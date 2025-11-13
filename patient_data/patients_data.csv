@@ -1,0 +1,2 @@
+patient_id,name,age,heart_rate,systolic_bp,diastolic_bp,cholesterol,blood_sugar,chest_pain,previous_heart_issues,arrival_time,waiting_minutes
+1001,Aman,20,100,120,80,200,125,1,True,2025-11-13 14:15:11,0
